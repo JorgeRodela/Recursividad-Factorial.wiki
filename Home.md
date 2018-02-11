@@ -1,4 +1,4 @@
-## Recursividad Factorial
+# Recursividad Factorial
 
 Escribimos un programa recursivo, para realizar un popular cálculo matemático. Considere el factorial de un
 entero positivo n, escrito como n! (y se pronuncia como “factorial de n”), que viene siendo el producto
@@ -33,7 +33,7 @@ factorial = 1;
 *  } 
 *  } 
 
-## Resultado:
+### Resultado:
 ![](https://lh3.googleusercontent.com/-bdsQ60tKUkw/Wn-GgS78kSI/AAAAAAAAAGw/bMzgo7TLwhMksHvWpR517rsdLjCBymZpACL0BGAs/w530-d-h331-n/secuencia%2Bfactorial.png)
 
 
@@ -43,7 +43,7 @@ factorial = 1;
 * from math import factorial
 * print(u"Calculo utilizando funcion built-in:{}".format(factorial(numACalcular)))
 
-## Resultado:
+### Resultado:
 ![](https://lh3.googleusercontent.com/-Ey7JoEY8bJo/Wn-NEtmG1CI/AAAAAAAAAHk/T7_B7QKARwgYpU5Cw2_zXIRFMH89V8fowCL0BGAs/w530-d-h69-n/recursividad%2Bfactorial.png)
 
 
